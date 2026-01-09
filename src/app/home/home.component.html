@@ -1,0 +1,77 @@
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Réservez Votre Séjour en Tunisie</h1>
+    <p>Explorez les meilleures destinations et profitez d'un séjour inoubliable</p>
+
+    <form id="search-form" class="search-form" action="#" method="get">
+      <input type="text" id="destination" name="destination" placeholder="Destination" required>
+
+      <div class="date-input-container" (click)="openDatePicker('check-in')">
+        <label for="check-in">Check in</label>
+        <input type="date" id="check-in" name="check-in" class="custom-date-input" required #checkInInput>
+        <div class="date-display">{{ checkInDisplay || 'Select date' }}</div>
+      </div>
+
+      <div class="date-input-container" (click)="openDatePicker('check-out')">
+        <label for="check-out">Check out</label>
+        <input type="date" id="check-out" name="check-out" class="custom-date-input" required #checkOutInput>
+        <div class="date-display">{{ checkOutDisplay || 'Select date' }}</div>
+      </div>
+
+      <input type="number" id="guests" name="guests" placeholder="Invités" min="1" required>
+      <button type="submit" class="cta-button">Rechercher</button>
+    </form>
+  </div>
+</section>
+
+<!-- Featured Hotels Carousel -->
+<section class="featured-hotels">
+  <div class="container">
+    <h2 class="section-title">Hôtels Populaires</h2>
+    <div id="hotelsCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#hotelsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#hotelsCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#hotelsCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-wrapper">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="../assets/hotel1.jpg" class="d-block w-100" alt="La sirène hotel">
+            <div class="price-tag">À partir de 180 DT</div>
+            <div class="carousel-caption d-none d-md-block">
+              <h5>La Sirène Hotel</h5>
+              <p>Profitez d'une vue imprenable sur la mer</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="../assets/hotel2.jpg" class="d-block w-100" alt="El Mouradi Hotel">
+            <div class="price-tag">À partir de 250 DT</div>
+            <div class="carousel-caption d-none d-md-block">
+              <h5>El Mouradi Hotel</h5>
+              <p>Luxe et confort au cœur de Hammamet</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="../assets/hotel3.jpg" class="d-block w-100" alt="Hotel Les Palmiers">
+            <div class="price-tag">À partir de 210 DT</div>
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Hotel Les Palmiers</h5>
+              <p>Une oasis de tranquillité à Djerba</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#hotelsCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#hotelsCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
